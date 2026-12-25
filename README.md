@@ -15,7 +15,6 @@
 <p align="center">
   🔭&nbsp; Building full-stack apps with <b>React</b>/<b>TypeScript</b> and <b>Node.js</b><br />
   🌱&nbsp; Learning <b>Express</b> APIs and <b>PostgreSQL</b> databases alongside the front end<br />
-  🤝&nbsp; Open to full-time roles from <b>January 2027</b>
 </p>
 
 <br />
