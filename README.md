@@ -8,13 +8,14 @@
 
 <p align="center">
   Full-Stack Developer from Japan 🇯🇵, based in Vancouver 🇨🇦.<br />
-  Studying Web &amp; Mobile App Development at <b>CICCC</b>, building and learning<br />
-  React/TypeScript front ends, Node.js/Express APIs, and PostgreSQL databases.
+  I build web apps with <b>Next.js</b>, <b>React</b>, and <b>TypeScript</b>,<br />
+  backed by <b>Node.js/Express</b> APIs and <b>PostgreSQL</b>.
 </p>
 
 <p align="center">
-  🔭&nbsp; Building full-stack apps with <b>React</b>/<b>TypeScript</b> and <b>Node.js</b><br />
-  🌱&nbsp; Learning <b>Express</b> APIs and <b>PostgreSQL</b> databases alongside the front end<br />
+  🔭&nbsp; Recent work: an admin console for a pet community app, and a tested REST API over 54,600 records<br />
+  🎓&nbsp; Completed Web Development coursework at <b>CICCC</b> in December 2026<br />
+  🤝&nbsp; Available for full-time roles from <b>January 2027</b>
 </p>
 
 <br />
